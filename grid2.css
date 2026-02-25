@@ -1,0 +1,30 @@
+.navbar{
+display: flex;
+justify-content: space-between;
+align-items: center;
+
+}
+ img {
+ width: 50px;
+ height: 50px;
+
+ }
+
+ .nav-links{
+    display: flex;
+    flex-direction: row;
+    gap: 20PX;
+ }
+
+ li {
+    list-stylE: NONE;
+    cursor: pointer;
+ }
+a{
+    text-decoration: none;
+
+}
+.logo{
+
+}
+

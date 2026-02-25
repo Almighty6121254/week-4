@@ -1,0 +1,12 @@
+.centered-container{
+display: flex;
+justify-content: center;
+align-items: center;
+height: 100vh;
+}
+.card {
+ padding: 50px;
+ background-color: blue;
+ border-radius: 50px;
+ box-shadow: 10px;   
+}

@@ -1,0 +1,40 @@
+.page-grid{
+    display: grid;
+    grid-template-columns: 200px 1fr 200px;
+    grid-template-rows: auto 1fr auto;
+    grid-template-areas: 
+    "header header header"
+    "sidebar content widget"
+    "footer footer footer";
+    gap: 16px;
+    min-height: 100vh;
+    background: white;
+}
+.header{
+    grid-area: header;
+    background-color: blue;
+    color: darkblue;
+    padding: 8px;
+}
+.sidebar{
+    grid-area: sidebar;
+    background: green;
+    padding: 8px;
+}
+.widget{
+    grid-area: widget;
+    background: gray;
+    padding: 8px;
+
+}
+.content{
+    grid-area:content ;
+    background: red;
+    padding: 8px;
+}
+.footer{
+    grid-area: footer;
+    background: yellowgreen;
+    color: darkblue;
+    padding: 8px;
+}
